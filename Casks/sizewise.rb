@@ -1,6 +1,6 @@
 cask "sizewise" do
-  version "1.4.0"
-  sha256 "122dde2fde8872ee0dc6cd8343237a0c7243fe9648f669a180ee1c4e81b5d1f8"
+  version "1.5.0"
+  sha256 "3ba433528ed05ab515fcc82e69564f8482abe7418cc626ab48a65ee79b4c7842"
 
   url "https://updates.getsizewise.app/Sizewise-#{version}.dmg"
   name "Sizewise"
